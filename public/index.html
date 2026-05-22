@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clean the Messy Room!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Clean the Messy Room</h1>
+      <div class="hud">
+        <div class="stat">Items left: <span id="itemsLeft">0</span></div>
+        <div class="stat">Time: <span id="timer">0</span>s</div>
+        <div class="stat">Score: <span id="score">0</span></div>
+        <button id="resetBtn" type="button">Reset</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="room" class="room" aria-label="Messy room">
+        <div class="room-label">The Room</div>
+        <!-- Loose items get injected here -->
+      </section>
+
+      <section class="zones" aria-label="Storage zones">
+        <div class="zone" data-zone="toybox">
+          <img class="zone-icon" alt="" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f9f8.svg" />
+          <div class="zone-label">Toy Box</div>
+          <div class="zone-hint">teddy, car, ball</div>
+        </div>
+        <div class="zone" data-zone="bookshelf">
+          <img class="zone-icon" alt="" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4da.svg" />
+          <div class="zone-label">Bookshelf</div>
+          <div class="zone-hint">books</div>
+        </div>
+        <div class="zone" data-zone="laundry">
+          <img class="zone-icon" alt="" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f9fa.svg" />
+          <div class="zone-label">Laundry</div>
+          <div class="zone-hint">shirts, socks</div>
+        </div>
+        <div class="zone" data-zone="shoes">
+          <img class="zone-icon" alt="" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f45f.svg" />
+          <div class="zone-label">Shoe Rack</div>
+          <div class="zone-hint">shoes</div>
+        </div>
+        <div class="zone" data-zone="trash">
+          <img class="zone-icon" alt="" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f5d1.svg" />
+          <div class="zone-label">Trash</div>
+          <div class="zone-hint">paper, apple core</div>
+        </div>
+        <div class="zone" data-zone="bed">
+          <img class="zone-icon" alt="" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f6cf.svg" />
+          <div class="zone-label">Bed</div>
+          <div class="zone-hint">pillow</div>
+        </div>
+        <div class="zone" data-zone="desk">
+          <img class="zone-icon" alt="" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/270f.svg" />
+          <div class="zone-label">Desk</div>
+          <div class="zone-hint">pencil, scissors, paint</div>
+        </div>
+      </section>
+    </main>
+
+    <div id="winOverlay" class="overlay hidden">
+      <div class="overlay-card">
+        <h2>Room is Clean!</h2>
+        <p>You sorted everything in <span id="finalTime">0</span> seconds.</p>
+        <p>Final score: <span id="finalScore">0</span></p>
+        <button id="playAgainBtn" type="button">Play Again</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

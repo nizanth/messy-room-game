@@ -1,0 +1,8 @@
+services:
+  messy-room-game:
+    build: .
+    image: messy-room-game:latest
+    container_name: messy-room-game
+    ports:
+      - "8080:80"
+    restart: unless-stopped
